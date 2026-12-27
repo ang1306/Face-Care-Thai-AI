@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สแกนประเมินความสมมาตรใบหน้า — รักษ์สมอง</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7bb2a44701f39d28===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#005A71',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0E7490',
+        'light-on-primary-container': '#D3F1FF',
+        'light-secondary': '#A73A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCE',
+        'light-on-secondary-container': '#571A00',
+        'light-tertiary': '#794602',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCBD',
+        'light-on-tertiary-container': '#4A2800',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F3F8F8',
+        'light-on-background': '#181C1E',
+        'light-surface': '#F3F8F8',
+        'light-surface-dim': '#D7DADD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EDF3F4',
+        'light-surface-container': '#E6EEF0',
+        'light-surface-container-high': '#DCE6E9',
+        'light-surface-container-highest': '#D2DEE2',
+        'light-on-surface': '#181C1E',
+        'light-surface-variant': '#DAE4E9',
+        'light-on-surface-variant': '#3F484C',
+        'light-outline': '#6F787D',
+        'light-outline-variant': '#BEC8CD',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EEF1F3',
+        'light-inverse-primary': '#81D1F0',
+        'dark-primary': '#81D1F0',
+        'dark-on-primary': '#003544',
+        'dark-primary-container': '#0E7490',
+        'dark-on-primary-container': '#D3F1FF',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#7F2B00',
+        'dark-on-secondary-container': '#FFDBCE',
+        'dark-tertiary': '#FFB86F',
+        'dark-on-tertiary': '#4A2800',
+        'dark-tertiary-container': '#693C00',
+        'dark-on-tertiary-container': '#FFDCBD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101416',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101416',
+        'dark-surface-dim': '#101416',
+        'dark-surface-bright': '#363A3C',
+        'dark-surface-container-lowest': '#0B0F11',
+        'dark-surface-container-low': '#181C1E',
+        'dark-surface-container': '#1C2022',
+        'dark-surface-container-high': '#272B2C',
+        'dark-surface-container-highest': '#313537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#3F484C',
+        'dark-on-surface-variant': '#BEC8CD',
+        'dark-outline': '#899297',
+        'dark-outline-variant': '#3F484C',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#006781',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans Thai"', 'sans-serif'],
+        'headline': ['"Noto Sans Thai"', 'sans-serif'],
+        'title': ['"Noto Sans Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+
+    <!-- Task Flow Top Bar -->
+    <header class="flex items-center justify-between gap-gutter-sm">
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="ย้อนกลับ" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low cursor-pointer shrink-0">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+      </button>
+
+      <div class="flex flex-col items-center text-center">
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">ขั้นตอนคัดกรองก่อนฝึก</span>
+        <h1 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">สแกนความสมมาตรใบหน้า</h1>
+      </div>
+
+      <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-mono text-label-sm tabular-nums shrink-0">
+        <span id="pose-counter" data-design-text-token="label-sm">5 / 5</span>
+      </span>
+    </header>
+
+    <!-- 5 Facial Assessment Poses -->
+    <nav aria-label="ท่าประเมินใบหน้า 5 ท่า" class="grid grid-cols-5 gap-gutter-xs">
+      <button type="button" onclick="selectPose(0)" class="pose-pill flex flex-col items-center justify-center py-gutter-xs px-1 rounded-md bg-success-container text-on-success-container font-label text-label-sm cursor-pointer">
+        <span data-design-text-token="label-sm">หน้าตรง</span>
+      </button>
+      <button type="button" onclick="selectPose(1)" class="pose-pill flex flex-col items-center justify-center py-gutter-xs px-1 rounded-md bg-success-container text-on-success-container font-label text-label-sm cursor-pointer">
+        <span data-design-text-token="label-sm">หันซ้าย</span>
+      </button>
+      <button type="button" onclick="selectPose(2)" class="pose-pill flex flex-col items-center justify-center py-gutter-xs px-1 rounded-md bg-success-container text-on-success-container font-label text-label-sm cursor-pointer">
+        <span data-design-text-token="label-sm">หันขวา</span>
+      </button>
+      <button type="button" onclick="selectPose(3)" class="pose-pill flex flex-col items-center justify-center py-gutter-xs px-1 rounded-md bg-success-container text-on-success-container font-label text-label-sm cursor-pointer">
+        <span data-design-text-token="label-sm">ยิ้ม</span>
+      </button>
+      <button type="button" onclick="selectPose(4)" class="pose-pill flex flex-col items-center justify-center py-gutter-xs px-1 rounded-md bg-light-primary text-light-on-primary font-label text-label-sm cursor-pointer">
+        <span data-design-text-token="label-sm">อา-อี-อู-โอ</span>
+      </button>
+    </nav>
+
+    <!-- Camera Preview with Face Symmetry Guide -->
+    <section class="relative w-full aspect-[3/4] max-h-[340px] rounded-lg overflow-hidden bg-light-surface-container-highest border border-light-outline-variant">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCabgzcYK_LVZFQuqnFx-Wo1YnZotZ64UsBMyPxne8rMrg-ktagXirTlbNJTeZJXfW1LqWd090Gm6sVv54Wdt30YLWLTH17vlHBkYgZqfgWT_gGU7LQBxUdRWRXsBwpDjGM6buzjVtaq5dzaVTgTkYBlPzgzQBZeNnHB-xtHtydHNHLyTkirw0TPIAE6L-ZCgauRIusQtJ-i6cPAZAZOcHgacYsYHWPxx-t6DRc0E8J_FfLvoww6sPdeS7j" alt="ภาพจากกล้องหน้าสำหรับประเมินความสมมาตรใบหน้าผู้ป่วย" class="w-full h-full object-cover object-top" data-stitch-original-src="c1a788290df69105===../../images/patient_face_scan.jpg">
+      <!-- Subtle Alignment Guide SVG -->
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 300 400" aria-hidden="true">
+        <ellipse cx="150" cy="185" rx="82" ry="110" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 6" opacity="0.85"></ellipse>
+        <line x1="150" y1="75" x2="150" y2="295" stroke="#81D1F0" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.9"></line>
+        <line x1="90" y1="225" x2="210" y2="225" stroke="#81D1F0" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.9"></line>
+      </svg>
+
+      <!-- Live Instruction Overlay -->
+      <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
+        <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-sm">
+          <span class="w-2 h-2 rounded-full bg-success"></span>
+          <span data-design-text-token="label-sm">AI กำลังตรวจจับใบหน้า</span>
+        </span>
+      </div>
+
+      <div class="absolute bottom-3 left-3 right-3 bg-light-inverse-surface/90 text-light-inverse-on-surface rounded-md px-gutter-md py-gutter-sm">
+        <p id="pose-instruction" class="font-body text-body-md text-center text-balance" data-design-text-token="body-md">
+          ท่าที่ 5 : ออกเสียง &#34;อา - อี - อู - โอ&#34; ชัด ๆ เพื่อตรวจมุมปาก
+        </p>
+      </div>
+    </section>
+
+    <!-- Result State Switcher (for previewing Pass <70% vs Fail >=70%) -->
+    <div class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded-lg bg-light-surface-container" role="tablist" aria-label="จำลองผลประเมิน">
+      <button id="sim-pass" type="button" role="tab" aria-selected="true" onclick="setResultMode(&#39;pass&#39;)" class="min-h-[40px] px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest text-success font-label text-label-sm cursor-pointer">
+        <span data-design-text-token="label-sm">ผล &lt; 70% (ผ่าน)</span>
+      </button>
+      <button id="sim-fail" type="button" role="tab" aria-selected="false" onclick="setResultMode(&#39;fail&#39;)" class="min-h-[40px] px-gutter-sm py-gutter-xs rounded-md bg-transparent text-light-on-surface-variant font-label text-label-sm cursor-pointer">
+        <span data-design-text-token="label-sm">ผล ≥ 70% (ไม่ผ่าน)</span>
+      </button>
+    </div>
+
+    <!-- Assessment Result Card: PASS (<70%) -->
+    <article id="result-pass" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">ค่าความไม่สมมาตรของใบหน้า</span>
+          <span class="font-mono text-mono-lg-mobile text-success tabular-nums" data-design-text-token="mono-lg-mobile">62%</span>
+        </div>
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-sm">ผ่านเกณฑ์ (&lt;70%)</span>
+        </span>
+      </div>
+
+      <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+        ประเมินปากเบี้ยวและการยิ้มอยู่ในเกณฑ์ที่ฝึกกายภาพบำบัดต่อได้ พร้อมเข้าสู่ท่าฤาษีดัดตน 15 ท่า
+      </p>
+
+      <footer class="pt-gutter-xs">
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-lg py-gutter-sm rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container cursor-pointer">
+          <span data-design-text-token="label-lg">หน้าถัดไป : ฝึกฤาษีดัดตน 15 ท่า</span>
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+        </button>
+      </footer>
+    </article>
+
+    <!-- Assessment Result Card: FAIL (>=70%) -->
+    <article id="result-fail" data-component-id="card-action-fail" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-error rounded-lg p-gutter-md flex flex-col gap-gutter-sm" hidden>
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">ค่าความไม่สมมาตรของใบหน้า</span>
+          <span class="font-mono text-mono-lg-mobile text-light-error tabular-nums" data-design-text-token="mono-lg-mobile">78%</span>
+        </div>
+        <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+          <span data-design-text-token="label-sm">ไม่ผ่านเกณฑ์ (≥70%)</span>
+        </span>
+      </div>
+
+      <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+        ตรวจพบอาการปากเบี้ยวหรือยิ้มลำบากชัดเจน (70% ขึ้นไป) กรุณาพักผ่อนและปรึกษาแพทย์หรือผู้ดูแล ไม่ต้องไปหน้าถัดไปในรอบนี้
+      </p>
+
+      <footer class="pt-gutter-xs">
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-lg py-gutter-sm rounded-lg bg-light-surface-container-high text-light-on-surface font-label text-label-lg border border-light-outline-variant hover:bg-light-surface-container-highest cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">refresh</span>
+          <span data-design-text-token="label-lg">สแกนประเมินใบหน้าใหม่อีกครั้ง</span>
+        </button>
+      </footer>
+    </article>
+
+  </div>
+
+  <script>
+    const poseTexts = [
+      'ท่าที่ 1: มองหน้าตรงเข้ากล้อง นิ่งค้างไว้ 3 วินาที',
+      'ท่าที่ 2: ค่อยๆ หันหน้าไปทางซ้ายช้าๆ',
+      'ท่าที่ 3: ค่อยๆ หันหน้าไปทางขวาช้าๆ',
+      'ท่าที่ 4: ยิ้มกว้างให้เห็นฟัน เพื่อตรวจความสมมาตรมุมปาก',
+      'ท่าที่ 5: ออกเสียง "อา - อี - อู - โอ" ชัดๆ เพื่อตรวจมุมปาก'
+    ];
+
+    function selectPose(idx) {
+      document.getElementById('pose-instruction').textContent = poseTexts[idx];
+      document.getElementById('pose-counter').textContent = `${idx + 1} / 5`;
+    }
+
+    function setResultMode(mode) {
+      const passCard = document.getElementById('result-pass');
+      const failCard = document.getElementById('result-fail');
+      const passBtn = document.getElementById('sim-pass');
+      const failBtn = document.getElementById('sim-fail');
+
+      if (mode === 'pass') {
+        passCard.hidden = false;
+        failCard.hidden = true;
+        passBtn.className = 'min-h-[40px] px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest text-success font-label text-label-sm cursor-pointer';
+        failBtn.className = 'min-h-[40px] px-gutter-sm py-gutter-xs rounded-md bg-transparent text-light-on-surface-variant font-label text-label-sm cursor-pointer';
+      } else {
+        passCard.hidden = true;
+        failCard.hidden = false;
+        failBtn.className = 'min-h-[40px] px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-error font-label text-label-sm cursor-pointer';
+        passBtn.className = 'min-h-[40px] px-gutter-sm py-gutter-xs rounded-md bg-transparent text-light-on-surface-variant font-label text-label-sm cursor-pointer';
+      }
+    }
+  </script>
+
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>

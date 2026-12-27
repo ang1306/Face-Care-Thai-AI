@@ -1,0 +1,6 @@
+{
+  "name": "Face Care Thai AI",
+  "description": "แอปพลิเคชันฟื้นฟูใบหน้าและฝึกกายภาพบำบัดฤาษีดัดตน 15 ท่าด้วย AI สำหรับผู้ป่วยโรคหลอดเลือดสมองและผู้ดูแล",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
